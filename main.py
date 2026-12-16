@@ -1,13 +1,35 @@
+from time import sleep
+
 def titre():
-    print("==========================")
-    print("      ENQUÊTE MYSTÈRE")
-    print("==========================")
+    print("==============================")
+    print("       ENQUÊTE MYSTÈRE")
+    print("==============================")
+    print("Une enquête pleine de mystères...")
+    sleep(1)
 
-titre()
 
-nom = input("Quel est le nom du détective ? ")
+def main():
+    nom_saisi = ""
 
-detective = {
-    "nom": nom
-}
+    while nom_saisi == "":
+        nom_saisi = input("Entrez le nom du détective : ")
 
+    detective = {
+        "nom": nom_saisi,
+        "chapitre": 1,
+        "score": 0,
+        "suspects_identifies": [],
+        "indices_trouves": []
+    }
+
+    titre()
+
+    sleep(1)
+
+    print("Bienvenue détective", detective["nom"])
+    print("Votre enquête commence...")
+
+    sleep(1)
+
+
+main()
