@@ -31,3 +31,7 @@ verite = {
         "E05": random.randint(0, 30)
     }
 }
+
+contexte = {
+    "interroges": []
+}
