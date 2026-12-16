@@ -2,7 +2,7 @@ from time import sleep
 
 def titre():
     print("==============================")
-    print("       ENQUÊTE MYSTÈRE")
+    print("       ENQUÊTE MYSTÈRE DU LOUVRE")
     print("==============================")
     print("Une enquête pleine de mystères...")
     sleep(1)
