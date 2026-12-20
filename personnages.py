@@ -2,7 +2,6 @@
 import json
 
 
-# 1. Fonction pour lire les personnages dans un fichier JSON
 def _lire_personnages(nom_fichier):
     with open(nom_fichier, "r", encoding="utf-8") as fichier:
         personnages = json.load(fichier)
@@ -19,15 +18,10 @@ def _lire_personnages(nom_fichier):
     return tuple(resultat)
 
 
-# 2. Structures de données globales
+VISITEURS = _lire_personnages("data/visiteurs.json")
 
-# Chargement des visiteurs
-VISITEURS = _lire_personnages("visiteurs.json")
+EMPLOYES = _lire_personnages("data/employes.json")
 
-# Chargement des employés
-EMPLOYES = _lire_personnages("employes.json")
-
-# Dictionnaire associant chaque code à son nom
 CODES = {}
 
 for personnage in VISITEURS + EMPLOYES:
