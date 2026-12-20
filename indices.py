@@ -120,3 +120,32 @@ def analyser(detective, verite):
     # 7. Retourner les scores
     return scores
 
+
+def afficher_cartes(detective, verite):
+    cartes = cartes_trouvees(detective, verite)
+
+    if len(cartes) == 0:
+        print("Vous n'avez trouvé aucune carte d'indice.")
+
+    else:
+        for carte in cartes:
+            print("------------------------------")
+            print("Code :", carte["code"])
+            print("Nom :", carte["nom"])
+            print("Description :", carte["description"])
+            print("Personnes impliquées :", carte["implique"])
+            print("Personnes innocentées :", carte["innocente"])
+
+        print("------------------------------")
+
+
+
+def afficher_scores(scores):
+
+    # Trier les personnages du plus suspect au moins suspect
+    classement = sorted(scores.items(), key=lambda x: x[1], reverse=True)
+
+    # Afficher le classement
+    for personne, score in classement:
+        print(personne, ":", score, "/100")
+
